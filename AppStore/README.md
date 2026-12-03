@@ -120,3 +120,17 @@ GitHub Pagesはmainブランチの`/docs`を公開する。配信されたURLが
 
 UIテストは `testCaptureEnglishStoreScreenshots` と `testCaptureStoreScreenshots` を個別実行する。
 スクリーンショットの書き出しは、各言語のテストだけを含むxcresultに対して行う（1結果につき7枚）。
+
+## 1.1.0 Apple Watch対応版の提出準備（2026-12-03）
+
+- リリースブランチ: `release/1.1.0-watch`（`feature/apple-watch` に main をマージ済み）
+- バージョン: `1.1.0` / ビルド: `3`（iOSアプリ・TreadmillKit・Watchアプリ・WatchKit の全ターゲットを project.yml で統一）
+- ストア掲載文: ja-JP / en-US の description.txt に Apple Watch の節を追加し、whatsnew.txt（新着情報）を新規作成
+- サポート／プライバシーページとアプリ内案内（AppInformation.json）は feature/apple-watch 側で更新済み
+
+### 提出前に残っていること（実機が必要）
+
+- [ ] Apple Watch実機での最終確認（WATCH_DEVELOPMENT.md の「Remaining device validation」: 心拍の取得間隔、権限拒否時、ハプティクス、iPhoneとの切断・再接続、履歴とヘルスケア保存の重複なし確認）
+- [ ] Xcodeで `xcodegen generate` → Archive → Validate → App Store Connectへアップロード
+- [ ] App Store Connectで 1.1.0 を作成し、whatsnew.txt の内容を「このバージョンの新機能」に入力、ビルド3を選択して審査提出
+- [ ] 必要に応じてApple Watchのスクリーンショットを追加

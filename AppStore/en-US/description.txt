@@ -11,6 +11,9 @@ Adjust speed and incline freely, or choose a program such as a 12-3-30 walk, hil
 HISTORY THAT HELPS YOU KEEP GOING
 Review weekly totals, workout details, splits, and speed and incline charts. If you missed a speed change, match your finished workout to the distance shown on your treadmill and recalculate calories before saving.
 
+APPLE WATCH APP
+See your live heart rate on Apple Watch while you work out. Set a target heart-rate range on iPhone and get haptic guidance when you drift out of it. Link the Watch to an iPhone workout, or record a standalone walk or run on the Watch alone. Heart-rate charts are available in your history on iPhone.
+
 OPTIONAL APPLE HEALTH INTEGRATION
 Read weight and height, save indoor walking and running workouts, and restore this app’s saved workouts after reinstalling. Workouts not saved to Apple Health cannot be restored. Older workouts may restore as summaries only.
 
@@ -19,4 +22,4 @@ No account required. No ads or tracking SDKs. Workout data is not sent to server
 
 English and Japanese are supported. Choose kilometers or miles in Settings.
 
-Requires an iPhone with iOS 17 or later. Steps require motion permission and carrying a supported iPhone; they may not be counted when the phone rests on the treadmill console. The app does not connect to or control treadmill hardware: keep the app’s settings aligned with the machine. Distance and calories are estimates based on entered settings and ACSM metabolic equations. This app is for general fitness recording, not medical use.
+Requires an iPhone with iOS 17 or later. Apple Watch features require watchOS 10 or later. Steps require motion permission and carrying a supported iPhone; they may not be counted when the phone rests on the treadmill console. The app does not connect to or control treadmill hardware: keep the app’s settings aligned with the machine. Distance and calories are estimates based on entered settings and ACSM metabolic equations. This app is for general fitness recording, not medical use.

@@ -1,0 +1,8 @@
+Apple Watch support is here.
+
+- Live heart rate on Apple Watch during your workout
+- Haptic guidance when you leave the target heart-rate range set on iPhone
+- Link the Watch to an iPhone workout, or record standalone on the Watch
+- Heart-rate charts in your workout history on iPhone
+
+To use the heart-rate guide, set your target range in Settings > Apple Watch Heart Rate Guide on iPhone.

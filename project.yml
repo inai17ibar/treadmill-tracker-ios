@@ -20,8 +20,8 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.inai17ibar.TreadmillKit
         GENERATE_INFOPLIST_FILE: true
-        MARKETING_VERSION: "1.0.0"
-        CURRENT_PROJECT_VERSION: "2"
+        MARKETING_VERSION: "1.1.0"
+        CURRENT_PROJECT_VERSION: "3"
   TreadmillTracker:
     type: application
     platform: iOS
@@ -41,8 +41,8 @@ targets:
         CFBundleDisplayName: トレッドミル
         CFBundleDevelopmentRegion: en
         CFBundleLocalizations: [ja, en]
-        CFBundleShortVersionString: "1.0.0"
-        CFBundleVersion: "2"
+        CFBundleShortVersionString: "1.1.0"
+        CFBundleVersion: "3"
         NSHealthShareUsageDescription: 消費カロリーの計算に使う体重と身長、および履歴の復元に使うこのアプリのワークアウト・距離・アクティブエネルギーを読み込みます。
         NSHealthUpdateUsageDescription: トレッドミルでのウォーキング・ランニングを、距離と消費カロリーとともにヘルスケアに保存します。
         NSMotionUsageDescription: ワークアウト中の歩数とピッチ（1 分あたりの歩数）を計測します。
@@ -74,8 +74,8 @@ targets:
         PRODUCT_MODULE_NAME: TreadmillKit
         PRODUCT_NAME: TreadmillKit
         GENERATE_INFOPLIST_FILE: true
-        MARKETING_VERSION: "1.0.0"
-        CURRENT_PROJECT_VERSION: "2"
+        MARKETING_VERSION: "1.1.0"
+        CURRENT_PROJECT_VERSION: "3"
   TreadmillWatch:
     type: application
     platform: watchOS
@@ -93,8 +93,8 @@ targets:
         CFBundleDisplayName: Treadmill
         CFBundleDevelopmentRegion: en
         CFBundleLocalizations: [ja, en]
-        CFBundleShortVersionString: "1.0.0"
-        CFBundleVersion: "2"
+        CFBundleShortVersionString: "1.1.0"
+        CFBundleVersion: "3"
         WKApplication: true
         WKCompanionAppBundleIdentifier: com.inai17ibar.TreadmillTracker
         WKBackgroundModes: [workout-processing]
