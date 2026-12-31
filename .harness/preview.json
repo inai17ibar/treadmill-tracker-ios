@@ -1,0 +1,6 @@
+{
+  "kind": "file",
+  "setup": ["xcodegen generate"],
+  "build": ["harness-ios-build --project TreadmillTracker.xcodeproj --scheme TreadmillTracker --out build/harness"],
+  "files": ["build/harness/export/*.ipa"]
+}
